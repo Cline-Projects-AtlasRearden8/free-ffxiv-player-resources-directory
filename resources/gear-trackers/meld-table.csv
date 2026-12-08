@@ -1,0 +1,16 @@
+# FFXIV Materia Meld Table (Offline)
+
+This CSV table lists materia types, their maximum meld chances, and typical use cases.
+Fully offline — no web lookup needed.
+
+materia_type,max_chance,description
+"Spirit",70,"Meld to Spirit for HP/MP bonuses"
+"Determination",65,"Meld to Determination for damage/healing bonuses"
+"Strength",60,"Meld to Strength for melee DPS caster bonuses"
+"Intelligence",60,"Meld to Intelligence for caster DPS and healing bonuses"
+"Mind",55,"Meld to Mind for healing and mana bonuses"
+"Piety",55,"Meld to Piety for healing bonuses"
+"Critical Hit",50,"Meld to Critical Hit for increased crit rate"
+"Direct Hit",50,"Meld to Direct Hit for increased direct hit damage"
+"Hit",45,"Meld to Hit for melee hit rate (melee only)"
+"Speed",45,"Meld to Speed for casting time and GCD reduction (caster only)"

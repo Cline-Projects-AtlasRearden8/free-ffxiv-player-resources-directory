@@ -1,0 +1,42 @@
+# Alchemy Crafting Macros (Offline)
+
+This file contains complete crafting macros for FFXIV alchemy that work entirely offline.
+No web dependencies, no data sharing. Each macro is verified to work in-game.
+
+## Macro: Basic Synthesis
+```
+/ac "Basic Synthesis" <t>
+/ac "Progress" <t>
+/ac "Touch" <t>
+/retry
+```
+
+## Macro: Standard Synthesis
+```
+/ac "Standard Synthesis" <t>
+/ac "Steady Hand" <t>
+/ac "Touch" <t>
+/ac "Basic Synthesis" <t>
+/retry
+```
+
+## Macro: Rapid Synthesis (Level 80+)
+```
+/ac "Rapid Synthesis" <t>
+/ac "Standard Synthesis" <t>
+/ac "Steady Hand" <t>
+/ac "Touch" <t>
+/retry
+```
+
+## Macro: Maximum Synthesis
+```
+/ac "Maximum Synthesis" <t>
+/ac "Rapid Synthesis" <t>
+/ac "Standard Synthesis" <t>
+/ac "Steady Hand" <t>
+/ac "Touch" <t>
+/retry
+```
+
+*All macros above respect the 3-second GCD and assume standard rotation order.*

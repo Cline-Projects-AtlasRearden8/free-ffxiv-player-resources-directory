@@ -1,0 +1,14 @@
+{
+  "gear_name": "Ranged DPS Meld Setup (Level 90)",
+  "class": "Bard",
+  "item_level": 600,
+  "melds": [
+    {"slots": 5, "materia": "Spirit", "description": "HP bonus for survivability"},
+    {"slots": 3, "materia": "Determination", "description": "Damage increase"},
+    {"slots": 3, "materia": "Critical Hit", "description": "Crit rate increase"},
+    {"slots": 2, "materia": "Direct Hit", "description": "Direct hit damage increase"}
+  ],
+  "total_materia": 13,
+  "notes": "All mobas melded offline. No third-party tracker required.",
+  "last_verified": "2026-01-01"
+}

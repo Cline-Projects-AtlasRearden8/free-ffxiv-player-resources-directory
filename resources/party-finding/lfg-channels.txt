@@ -1,0 +1,29 @@
+# FFXIV Party-Finding Channels (Offline)
+
+Static list of party-finding channels and static LFG listings. No external API, no real-time data required.
+
+## Discord LFG Channels (Offline-Readable)
+
+- `#savage-raid` — Static Savage raid static recruitment
+- `#p1s-3man` — Static 3-man Pandemonium Island listings
+- `#b Coil-100` — Static 100-Coil listings
+- `#casual-shenanigans` — Casual duty finder groups
+
+## Party-Finding Tags (Copy-Paste Ready)
+
+Use these tags in-game or on static forums:
+
+```
+[3-man PF] P1S 230++ healer LFM
+[4-man PF] E1S 240+ dps LFM
+[8-man PF] S1S 230+ tank/healer/dps LFM
+[Alliance] A1S 230+ full clear LFM
+```
+
+## Static Instance Guides (Offline Files)
+
+Each guide below is a Markdown file with boss mechanics, no live data.
+
+- `p1s.md` — Pandemonium: Server 1 (3-man)
+- `e1s.md` — Erthryon: Server 1 (4-man)
+- `s1s.md` — Sephirot: Server 1 (8-man alliance)
