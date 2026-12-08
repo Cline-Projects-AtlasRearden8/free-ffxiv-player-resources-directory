@@ -30,7 +30,7 @@ cd free-ffxiv-player-resources-directory
 pip install -r requirements.txt
 
 # Run the resource linter to verify all offline resources
-python -m resources.lint
+python -m resources lint
 
 # Run automated tests
 pytest
@@ -50,13 +50,13 @@ python -m resources list-categories
 python -m resources show macros
 
 # Access gear tracker data locally
-python -m resources show gear
+python -m resources show gear-trackers
 
 # Export vent chart references
-python -m resources show vents
+python -m resources show vent-charts
 
 # Find party-finding tools and guides
-python -m resources show parties
+python -m resources show party-finding
 ```
 
 ---
@@ -67,12 +67,12 @@ The directory is split into four curated categories, all designed for offline, p
 
 | Category | Description | Offline Capable |
 |---|---|---|
-| **crafting-macros** | User-contributed and vetted crafting macros for alchemy, blacksmithing, cooking, leatherworking, and more. No web dependencies. | ✅ |
+| **crafting-macros** | User-contributed and vetted crafting macros for all 8 FFXIV professions: alchemy, blacksmithing, carpentry, goldsmith, leatherworking, bonecraft, cooking, and weaving. No web dependencies. | ✅ |
 | **gear-trackers** | Materia meld tables, stat spreadsheets, and gear optimization files that work completely locally. | ✅ |
-| **vent-charts** | Ventilation and rotation charts for DPS classes, available as static Markdown and CSV exports. | ✅ |
+| **vent-charts** | DPS, healer, and tank rotation charts as static Markdown files. | ✅ |
 | **party-finding** | Pre-made group finder listings, static LFG channels, and static instance guides without external API calls. | ✅ |
 
-Each category lives in its own subdirectory with a `README.md` and a `lint` script to validate file integrity.
+Each category lives in its own subdirectory with resource files and a `lint` script to validate file integrity.
 
 ---
 
